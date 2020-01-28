@@ -31,9 +31,9 @@ To understand what has gone wrong, we need to start first with the centralised n
 
 ## Measures can be took in consideration for better FY20
 These are certain steps Indian government could take to resolve the problem standing on its doorsteps:
-*Give auto sector incentives to invest and shift to electric vehicles
-*Incentives to auto sector employees to up-skill on electric vehicles
  *  Change GST collection to quarterly for companies below Rs 1 crore
+* Give auto sector incentives to invest and shift to electric vehicles
+* Incentives to auto sector employees to up-skill on electric vehicles
 * Reduce the GST slab rates
 * Adopt the Direct Tax Code, cut income tax for the bottom slab
 * Improve credit flow to both consumer and industry
