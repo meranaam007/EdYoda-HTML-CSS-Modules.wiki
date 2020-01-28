@@ -33,14 +33,14 @@ To understand what has gone wrong, we need to start first with the centralised n
 These are certain steps Indian government could take to resolve the problem standing on its doorsteps:
 *Give auto sector incentives to invest and shift to electric vehicles
 *Incentives to auto sector employees to up-skill on electric vehicles
-*Change GST collection to quarterly for companies below Rs 1 crore
-*Reduce the GST slab rates
-*Adopt the Direct Tax Code, cut income tax for the bottom slab
-*Improve credit flow to both consumer and industry
-*Reduce real interest rates by 135 basis points as cost of capital has to come down
-*Change the credit culture in public sector banks
-*Stimulus should drive investment, up-skilling for displaced employees
-*Factor market reforms, including bringing the cost of land down.
+ *  Change GST collection to quarterly for companies below Rs 1 crore
+* Reduce the GST slab rates
+* Adopt the Direct Tax Code, cut income tax for the bottom slab
+* Improve credit flow to both consumer and industry
+* Reduce real interest rates by 135 basis points as cost of capital has to come down
+* Change the credit culture in public sector banks
+* Stimulus should drive investment, up-skilling for displaced employees
+* Factor market reforms, including bringing the cost of land down.
 
 
 
